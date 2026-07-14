@@ -1,0 +1,16 @@
+# never commit financial data or generated reports
+*.xlsx
+*.pdf
+*.docx
+*.jpg
+*.png
+Q1/
+Q2/
+Q3/
+Q4/
+assets/
+_chk/
+__pycache__/
+*.pyc
+.venv/
+.env
